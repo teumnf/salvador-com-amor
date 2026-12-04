@@ -209,10 +209,12 @@ section{padding-block:var(--section)}
 @media (max-width:560px){
   .crew{grid-template-columns:repeat(2,1fr);gap:var(--s-4) var(--s-2)}
   .actions .btn{width:100%}
+  .actions .volunteer-links{width:100%}
+  .actions .volunteer-links .btn{width:auto;flex:1;padding-inline:1rem}
 }
 @media (prefers-reduced-motion:reduce){
   .pulse path{animation:none;stroke-dashoffset:0}
-  .btn,.menu-btn i,.menu-btn i::before,.menu-btn i::after{transition:none}
+  .btn,.menu-btn i,.menu-btn i::before,.menu-btn i::after,.instagram-icon{transition:none}
 }
 
 /* ===== v2: acabamento corporativo (cores da logo mantidas) ===== */
@@ -247,6 +249,10 @@ h2{letter-spacing:-.025em}
 .front:nth-of-type(even) .frame{order:2}
 .front h3::before{content:"";display:block;width:2.4rem;height:2px;background:var(--red);margin-bottom:1rem}
 .role{font:400 .8rem/1.5 var(--mono);color:var(--ink-soft)}
+.volunteer-links{display:flex;align-items:center;gap:.75rem}
+.instagram-icon{display:inline-grid;place-items:center;flex:none;width:3.2rem;height:3.2rem;border:1px solid rgba(255,255,255,.62);border-radius:50%;color:var(--white);text-decoration:none;transition:background-color .2s,border-color .2s}
+.instagram-icon:hover{background:rgba(255,255,255,.12);border-color:#fff}
+.instagram-icon svg{width:1.35rem;height:1.35rem}
 .age{font-family:var(--mono);font-size:clamp(.72rem,3vw,.82rem)}
 /* rodapé centralizado */
 .foot-grid{grid-template-columns:1fr;justify-items:center;text-align:center;gap:var(--s-3)}
@@ -394,7 +400,10 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
         <h1>Juntos somos mais fortes.</h1>
         <p class="lead">O Salvador Com Amor leva comida, companhia e atenção a quem precisa. Somos um projeto de voluntários, sem fins lucrativos e aberto a todos.</p>
         <div class="actions">
-          <a class="btn btn-red" href="https://www.instagram.com/salvador.comamor/" target="_blank" rel="noopener">Quero ser voluntário</a>
+          <div class="volunteer-links">
+            <a class="btn btn-red" href="https://ig.me/m/salvador.comamor" target="_blank" rel="noopener">Quero ser voluntário</a>
+            <a class="instagram-icon" href="https://www.instagram.com/salvador.comamor/" target="_blank" rel="noopener" aria-label="Abrir o perfil do Salvador Com Amor no Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ig"/></svg></a>
+          </div>
           <a class="btn btn-line" href="#doe">Fazer uma doação</a>
         </div>
       </div>
@@ -566,7 +575,10 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
       </div>
       <div class="panel">
         <p class="handle">@salvador.comamor</p>
-        <a class="btn btn-red" href="https://www.instagram.com/salvador.comamor/" target="_blank" rel="noopener">Quero ser voluntário</a>
+        <div class="volunteer-links">
+          <a class="btn btn-red" href="https://ig.me/m/salvador.comamor" target="_blank" rel="noopener">Quero ser voluntário</a>
+          <a class="instagram-icon" href="https://www.instagram.com/salvador.comamor/" target="_blank" rel="noopener" aria-label="Abrir o perfil do Salvador Com Amor no Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ig"/></svg></a>
+        </div>
       </div>
     </div>
   </section>
