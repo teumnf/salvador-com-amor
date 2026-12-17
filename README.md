@@ -48,4 +48,5 @@ Para ver no seu computador, basta dar dois cliques no `index.html`.
 - O site é estático: não tem banco de dados, chaves de API, autenticação, contas, cookies de sessão, formulários, uploads ou endpoints próprios. As proteções específicas para esses recursos não se aplicam.
 - HTTPS obrigatório está ativado no GitHub Pages. A política CSP limita scripts ao código inline aprovado, imagens a arquivos locais/data URI e fontes ao Google Fonts. O hash da política deve ser atualizado se o script inline mudar.
 - O repositório é público; o GitHub Secret Scanning e a proteção contra envio de segredos estão ativados. Nunca coloque chaves, senhas ou tokens no HTML, CSS, JavaScript ou histórico Git.
+- O `.gitignore` exclui arquivos locais `.env*`, chaves privadas e `.DS_Store`. Isso evita envios acidentais, mas não torna segredos embutidos no código do navegador privados.
 - Não há manifestos de dependências de pacotes para escanear. O GitHub Pages não permite configurar cabeçalhos HTTP arbitrários neste tipo de publicação; políticas que exigem cabeçalhos de resposta, como HSTS e proteção contra enquadramento, não podem ser definidas pelo site.
