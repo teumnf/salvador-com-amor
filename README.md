@@ -42,3 +42,10 @@ Para ver no seu computador, basta dar dois cliques no `index.html`.
 - O repositório é público no plano gratuito, então tudo o que está no site (inclusive o PIX e os Instagrams) fica visível.
 - Confirme a autorização de imagem de todas as pessoas que aparecem nas fotos, especialmente crianças, idosos e pessoas em situação de rua.
 - As fontes vêm do Google Fonts, então o site precisa de internet para aparecer com a tipografia completa.
+
+## Segurança aplicada
+
+- O site é estático: não tem banco de dados, chaves de API, autenticação, contas, cookies de sessão, formulários, uploads ou endpoints próprios. As proteções específicas para esses recursos não se aplicam.
+- HTTPS obrigatório está ativado no GitHub Pages. A política CSP limita scripts ao código inline aprovado, imagens a arquivos locais/data URI e fontes ao Google Fonts. O hash da política deve ser atualizado se o script inline mudar.
+- O repositório é público; o GitHub Secret Scanning e a proteção contra envio de segredos estão ativados. Nunca coloque chaves, senhas ou tokens no HTML, CSS, JavaScript ou histórico Git.
+- Não há manifestos de dependências de pacotes para escanear. O GitHub Pages não permite configurar cabeçalhos HTTP arbitrários neste tipo de publicação; políticas que exigem cabeçalhos de resposta, como HSTS e proteção contra enquadramento, não podem ser definidas pelo site.
